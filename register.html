@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <script defer src="./script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./style.css" />
+  <title>Register</title>
+</head>
+
+<body id="body" class="w-full min-h-screen h-full bg-white ">
+  <div class="max-w-[1440px] w-full h-full mx-auto py-20 flex flex-col items-center">
+    <button id="darkmodeToggle" class="mb-8 px-6 py-2  bg-gray-300 text-black rounded-lg ">Enable Darkmode</button>
+
+    <div class="flex items-center gap-[130px]">
+      <img src="./75f394c0a1c7dc5b68a42239311e510f54d8cd59.jpg"alt="authimg.png"class="w-[400px] h-[400px] object-cover  shadow-md"/>
+
+      <div class="flex flex-col">
+        <h1 id="h1" class="inter-medium text-[36px] text-black">Create an Account</h1>
+        <p class="inter mt-6 text-gray-700">Enter your details below</p>
+        <div class="mt-12 mb-10 flex flex-col gap-10"> 
+            <input class="border-b borer-black pb-2" placeholder="First Name" type="text" id="registerNameInput"> 
+            <input class="border-b borer-black pb-2" placeholder="Last Name" type="text" id="registerLastNameInput">
+            <input class="border-b borer-black pb-2" placeholder="Email" id="registerEmailInput"> 
+            <input class="border-b borer-black pb-2" placeholder="Password" type="password" id="registerPasswordInput"> </div>
+
+        <button id="registerBtn" class="= border border-black py-4 inter-medium text-black cursor-pointer  ">Create Account </button>
+
+        <a class="inter-light mt-4" href="./login.html">
+          Already have an account? <span class="inter-medium underline">Log in</span>
+        </a>
+      </div>
